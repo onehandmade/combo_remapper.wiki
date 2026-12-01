@@ -1,4 +1,4 @@
- # Welcome to Combo ReMapper
+# Welcome to Combo ReMapper
 
 Magyar nyelvű oldalak: [[Kezdőlap|Home HU]]
 
